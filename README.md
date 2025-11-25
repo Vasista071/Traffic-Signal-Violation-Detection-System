@@ -115,10 +115,10 @@ A **traffic line** is manually drawn on a preview frame. If a vehicle crosses th
 
 ## 👨‍💻 Author
 
-**Snega Sri A**  
+**Vasista sowrya vardhan reddy**  
 B.Tech AI Engineering  
 Amrita Vishwa Vidyapeetham  
-📫 [snegasria3@gmail.com](mailto:snegasria3@gmail.com)
+📫 [vasista071@gmail.com](mailto:vasista071@gmail.com)
 
 ---
 
